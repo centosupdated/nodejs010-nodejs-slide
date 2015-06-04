@@ -3,8 +3,8 @@
 %{?nodejs_find_provides_and_requires}
 
 Name:       %{?scl_prefix}nodejs-slide
-Version:    1.1.5
-Release:    2%{?dist}
+Version:    1.1.6
+Release:    1%{?dist}
 Summary:    A flow control library that fits in a slideshow
 License:    ISC
 URL:        https://github.com/isaacs/slide-flow-control
@@ -45,6 +45,9 @@ rm -rf %{buildroot}
 %doc LICENSE README.md
 
 %changelog
+* Thu Jan 08 2015 Tomas Hrcka <thrcka@redhat.com> - 1.1.6-1
+- New upstream release
+
 * Thu Oct 17 2013 Tomas Hrcka <thrcka@redhat.com> - 1.1.5-2
 - replace provides and requires with macro
 
